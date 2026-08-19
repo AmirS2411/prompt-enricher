@@ -1,0 +1,16 @@
+.DS_Store
+
+# Swift build products
+.build/
+build/
+
+# Local release artifacts
+DMG Releases/
+Sparkle Feed/
+
+# Local signing material. Never publish private keys or certificates.
+certs/
+
+# Local editor and OS files
+*.swp
+*.log
